@@ -1,4 +1,4 @@
-![Sagar Sengupta — Software developer working on computer vision, AI systems and web apps](./assets/landscape.png)
+![Sagar Sengupta — Software developer. A pixel-art robot drifts a red kart around a neon circuit.](./assets/retro-kart.png)
 
 <p align="center">
   <a href="https://sagar-sengupta.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
