@@ -1,4 +1,4 @@
-![Sagar Sengupta — Software developer. A pixel-art robot drifts a red kart around a neon circuit.](./assets/retro-kart.png)
+![Sagar Sengupta — Software developer. Pixel-art coding desk with Python, Java, TypeScript, JavaScript and React icons.](./assets/pixel-studio.png)
 
 <p align="center">
   <a href="https://sagar-sengupta.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
