@@ -5,6 +5,7 @@
   <a href="https://www.linkedin.com/in/sagar-sengupta/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://orcid.org/0009-0002-7146-5406">ORCID</a> &nbsp;·&nbsp;
   <a href="https://x.com/sagar_003a">X</a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/sagar_20035/">LeetCode</a> &nbsp;·&nbsp;
   <a href="https://github.com/Sagarsen2003?tab=repositories">All repositories</a>
 </p>
 
