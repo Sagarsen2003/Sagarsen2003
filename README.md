@@ -37,6 +37,7 @@ I use **Python** for computer vision and automation, **TypeScript** for web apps
 
 - [**Lumina Music**](https://github.com/Sagarsen2003/lumina-music) pairs synced lyrics with crossfade and a ten-band Web Audio equalizer. [Open player](https://lumina-music-seven.vercel.app/)
 - [**Weathery**](https://github.com/Sagarsen2003/weathery-) charts hourly forecasts and a ten-day outlook with React and Open-Meteo. [Check the weather](https://sagarsen2003.github.io/weathery-/)
+- [**Tickline**](https://github.com/Sagarsen2003/Tickline) Its a Demo Website for Tracking Stocks of Indian , Global Corporate , Tech , Business Company's.[Take a Look](https://tickline-sagar.vercel.app/)
 - [**AquaMind**](https://github.com/Sagarsen2003/Aqua-Mind) is an Android app for logging water intake and tracking daily hydration goals.
 - [**To-Do List**](https://github.com/Sagarsen2003/To-Do-List-Web-app) lets you add and remove tasks in the browser. [Try it](https://sagarsen2003.github.io/To-Do-List-Web-app/)
 - [**Calculator**](https://github.com/Sagarsen2003/Non-Scientific-Calculator-App) supports chained calculations and lets you correct one digit at a time. [Try it](https://sagarsen2003.github.io/Non-Scientific-Calculator-App/)
