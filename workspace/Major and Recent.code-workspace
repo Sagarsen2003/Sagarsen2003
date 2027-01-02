@@ -1,0 +1,52 @@
+{
+  "folders": [
+    {
+      "name": "AlgoVisualize",
+      "path": "Projects/AlgoVisualize"
+    },
+    {
+      "name": "Docify",
+      "path": "Projects/Docify"
+    },
+    {
+      "name": "NeuroLens",
+      "path": "Projects/Brain-tumor-detection---analysis-web-system"
+    },
+    {
+      "name": "Antarctica X Atlas",
+      "path": "Projects/antarctica-x-atlas"
+    },
+    {
+      "name": "Tickline",
+      "path": "Projects/Tickline"
+    },
+    {
+      "name": "LeetCode Solutions",
+      "path": "Projects/LeetCode-Solved--Problems"
+    },
+    {
+      "name": "AquaMind",
+      "path": "Projects/Aqua-Mind"
+    },
+    {
+      "name": "Lumina Music",
+      "path": "Projects/lumina-music"
+    },
+    {
+      "name": "RetroLensa",
+      "path": "Projects/retrolensa"
+    },
+    {
+      "name": "Forza Hand Controller",
+      "path": "Projects/forza-hand-controller"
+    },
+    {
+      "name": "JARVIS",
+      "path": "Projects/JARVIS"
+    },
+    {
+      "name": "Weathery",
+      "path": "Projects/weathery-"
+    }
+  ]
+}

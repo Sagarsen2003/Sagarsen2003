@@ -1,0 +1,104 @@
+{
+  "folders": [
+    {
+      "name": "AlgoVisualize",
+      "path": "Projects/AlgoVisualize"
+    },
+    {
+      "name": "Docify",
+      "path": "Projects/Docify"
+    },
+    {
+      "name": "NeuroLens",
+      "path": "Projects/Brain-tumor-detection---analysis-web-system"
+    },
+    {
+      "name": "Antarctica X Atlas",
+      "path": "Projects/antarctica-x-atlas"
+    },
+    {
+      "name": "Tickline",
+      "path": "Projects/Tickline"
+    },
+    {
+      "name": "LeetCode Solutions",
+      "path": "Projects/LeetCode-Solved--Problems"
+    },
+    {
+      "name": "AquaMind",
+      "path": "Projects/Aqua-Mind"
+    },
+    {
+      "name": "Lumina Music",
+      "path": "Projects/lumina-music"
+    },
+    {
+      "name": "RetroLensa",
+      "path": "Projects/retrolensa"
+    },
+    {
+      "name": "Forza Hand Controller",
+      "path": "Projects/forza-hand-controller"
+    },
+    {
+      "name": "JARVIS",
+      "path": "Projects/JARVIS"
+    },
+    {
+      "name": "Weathery",
+      "path": "Projects/weathery-"
+    },
+    {
+      "name": "Airline Management System",
+      "path": "Projects/Airline-Management-System"
+    },
+    {
+      "name": "Flight Announcement System",
+      "path": "Projects/flight-announcement-system"
+    },
+    {
+      "name": "Railway Announcement System",
+      "path": "Projects/railway-announcement-system"
+    },
+    {
+      "name": "QR Code Generator",
+      "path": "Projects/QR-Code-Genarator"
+    },
+    {
+      "name": "Face Scanner",
+      "path": "Projects/face-scanner"
+    },
+    {
+      "name": "To-Do List",
+      "path": "Projects/To-Do-List-Web-app"
+    },
+    {
+      "name": "Calculator",
+      "path": "Projects/Non-Scientific-Calculator-App"
+    },
+    {
+      "name": "Drum Kit",
+      "path": "Projects/Drum-kit"
+    },
+    {
+      "name": "Simon",
+      "path": "Projects/Simon-Game"
+    },
+    {
+      "name": "Pig Dice Game",
+      "path": "Projects/dice-rolling-game"
+    },
+    {
+      "name": "Dice Game",
+      "path": "Projects/Dice-Game"
+    },
+    {
+      "name": "Guess My Number",
+      "path": "Projects/Guess-my-Number"
+    },
+    {
+      "name": "Rock Paper Scissors",
+      "path": "Projects/Rock-Paper-Scissor-game"
+    }
+  ]
+}
